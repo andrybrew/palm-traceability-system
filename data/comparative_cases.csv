@@ -1,0 +1,9 @@
+case,scenario,required_items,valid_items_baseline,valid_items_proposed,rt_min_baseline,rt_min_proposed,vl_min_baseline,vl_min_proposed,traced_baseline,traced_proposed,note_baseline,note_proposed
+C1,"Complete traceability case",14,14,14,18.5,8.2,10.5,5.0,1,1,"",""
+C2,"Missing legality document",14,9,13,23.1,9.8,16.8,6.4,0,1,"Physical legality record scattered across intermediaries","Certification status pending external validation"
+C3,"Missing spatial origin evidence",14,8,10,18.3,8.8,13.2,6.8,0,0,"Upstream GPS polygon absent","GPS polygon never captured upstream (first-mile gap)"
+C4,"Aggregation ambiguity at collection center",14,9,13,26.4,11.4,19.4,7.5,0,1,"FFB commingled without parent lot link","Sub-lot proportion detail incomplete"
+C5,"Tonnage inconsistency (delivery order vs. mill receipt)",14,11,13,22.5,10.1,14.5,6.6,1,1,"","Transfer timestamp delayed by offline synchronization"
+C6,"Delayed supporting evidence",14,11,13,24.0,9.5,15.2,6.3,1,1,"","Certification status upload pending from external party"
+C7,"Incomplete mill reconciliation",14,12,13,20.2,8.8,12.1,5.7,1,1,"","Downstream output reference not yet linked"
+C8,"Urgent audit retrieval request",14,12,13,19.8,8.6,11.1,5.3,1,1,"","Downstream output reference not yet formed"
